@@ -1,0 +1,24 @@
+[
+  {
+    "Category":"Feature Request",
+    "Feedback":"Add export button",
+    "Count":3,
+    "Customer":[
+      "A",
+      "B",
+      "D"
+    ],
+    "Rationale":"Now requested by three customers.",
+    "Change Type":"Increased Mentions"
+  },
+  {
+    "Category":"UX Improvement",
+    "Feedback":"Improve dashboard",
+    "Count":1,
+    "Customer":[
+      "E"
+    ],
+    "Rationale":"E wants a better dashboard.",
+    "Change Type":"New Feedback"
+  }
+]

@@ -1,0 +1,8 @@
+let CustomerProductEngaementDetail = database('cxedata').CRM_DimCustomerProduct 
+| join kind=inner (database('cxedata').DimTenant) on $left.TenantId == $right.TenantId 
+| join kind=inner (database('cxedata').DimCustomer) on $left.TPID == $right.TPID 
+| join kind=inner (database('cxedata').CRM_DimCustomerProductNotes) on $left.CustomerProductId == $right.CustomerProductId 
+| project Customer=TPAccountName, Feedback=Notes, TPID, TenantId, TenantName, CustomerProductId, CRMProductName, Owner, OwnerType, SalesStage, CreatedDate, ModifiedDate, NotesModifiedOnDate=ModifiedOn, NotesCreatedBy=CreatedBy
+CustomerProductEngaementDetail 
+| where NotesModifiedOnDate >= ago(30d) 
+| where CRMProductName == 'Data Security Investigations (DSI)' 

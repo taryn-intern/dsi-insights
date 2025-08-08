@@ -1,0 +1,8 @@
+semantic-kernel
+python-dotenv
+pandas
+azure-kusto-data
+apscheduler
+requests
+tabulate
+# Add Power BI/SharePoint/Teams SDKs as needed
